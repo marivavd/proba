@@ -1,0 +1,44 @@
+name: app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  get: ^4.7.3
+  gametime_uikit:
+    git:
+      url: https://gitea.intelligent-system.ru/train2026/Prof26_Alexey.git
+      ref: gametime/1/uikit/master
+  query:
+    git:
+      url: https://gitea.intelligent-system.ru/jukov_artem/prof-26.git
+      ref: main
+      path: packages/query
+  logging_helper:
+    git:
+      url: https://gitea.intelligent-system.ru/train2026/logging_helper.git
+      ref: master
+  dio: ^5.9.2
+  logging: ^1.3.0
+  appmetrica_plugin: ^4.0.0
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  assets:
+    - assets/images/
+
+  uses-material-design: true

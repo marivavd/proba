@@ -1,0 +1,10 @@
+export 'combat_information_page.dart';
+export 'discover_page.dart';
+export 'game_circle_page.dart';
+export 'game_image_page.dart';
+export 'landing_page.dart';
+export 'login_page.dart';
+export 'player_information_page.dart';
+export 'schedule_game_page.dart';
+export 'sign_up_page.dart';
+export 'statistic_page.dart';
